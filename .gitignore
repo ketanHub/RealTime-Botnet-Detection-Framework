@@ -1,0 +1,15 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+
+# Editor files
+.vscode/
+
+# OS files
+.DS_Store
+
+# PCAP files
+*.pcap

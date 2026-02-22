@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Live Botnet Detector",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/live_botnet_detector.py",
+      "console": "integratedTerminal"
+    }
+  ]
+}
